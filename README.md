@@ -8,6 +8,7 @@
   - [x] HTML
   - [x] CSS
   - [x] JavaScript
+  - [x] DOM
 - Programming
   - [x] Python
 - UI/UX & Design
