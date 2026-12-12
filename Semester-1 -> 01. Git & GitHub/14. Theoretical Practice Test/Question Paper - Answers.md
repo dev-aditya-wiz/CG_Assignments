@@ -6,7 +6,7 @@
 
 ---
 
-## Section A 
+## Section A
 
 
 **4 × 3 = 12 Marks**
@@ -133,4 +133,3 @@ Include these concepts:
 | **C — Scenario Based** |               2 |       **20** |
 | **Total**              | **9 Questions** | **50 Marks** |
 | **Time**               |  **60 Minutes** |              |
-
